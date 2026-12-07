@@ -1,6 +1,1728 @@
 {
     "daily": [
         {
+            "date": "2026-06-21 to 2026-12-07",
+            "id": "danbooru-2026-12-07.csv",
+            "stats": {
+                "general": {
+                    "percent": [
+                        {
+                            "tag": "flower_hairclip",
+                            "old": 127,
+                            "new": 3544,
+                            "diff": 3417,
+                            "percent": 2690.551181102362
+                        },
+                        {
+                            "tag": "zither",
+                            "old": 69,
+                            "new": 1350,
+                            "diff": 1281,
+                            "percent": 1856.5217391304348
+                        },
+                        {
+                            "tag": "two-sided_robe",
+                            "old": 100,
+                            "new": 1776,
+                            "diff": 1676,
+                            "percent": 1676.0000000000002
+                        },
+                        {
+                            "tag": "kinky_hair",
+                            "old": 216,
+                            "new": 3616,
+                            "diff": 3400,
+                            "percent": 1574.0740740740741
+                        },
+                        {
+                            "tag": "full_cleavage",
+                            "old": 1623,
+                            "new": 23861,
+                            "diff": 22238,
+                            "percent": 1370.1786814540974
+                        },
+                        {
+                            "tag": "open_onesie",
+                            "old": 50,
+                            "new": 694,
+                            "diff": 644,
+                            "percent": 1288.0
+                        },
+                        {
+                            "tag": "synthwave",
+                            "old": 64,
+                            "new": 781,
+                            "diff": 717,
+                            "percent": 1120.3125
+                        },
+                        {
+                            "tag": "amekaji_gyaru",
+                            "old": 165,
+                            "new": 1886,
+                            "diff": 1721,
+                            "percent": 1043.030303030303
+                        },
+                        {
+                            "tag": "pink_claws",
+                            "old": 59,
+                            "new": 671,
+                            "diff": 612,
+                            "percent": 1037.2881355932204
+                        },
+                        {
+                            "tag": "diamond-shaped_earrings",
+                            "old": 197,
+                            "new": 2015,
+                            "diff": 1818,
+                            "percent": 922.8426395939086
+                        },
+                        {
+                            "tag": "humanized_skin_color",
+                            "old": 110,
+                            "new": 1077,
+                            "diff": 967,
+                            "percent": 879.0909090909091
+                        },
+                        {
+                            "tag": "black_undershirt",
+                            "old": 55,
+                            "new": 527,
+                            "diff": 472,
+                            "percent": 858.1818181818182
+                        },
+                        {
+                            "tag": "spiked_ball",
+                            "old": 50,
+                            "new": 468,
+                            "diff": 418,
+                            "percent": 836.0
+                        },
+                        {
+                            "tag": "two-tone_robe",
+                            "old": 202,
+                            "new": 1575,
+                            "diff": 1373,
+                            "percent": 679.7029702970298
+                        },
+                        {
+                            "tag": "bow_garter_belt",
+                            "old": 63,
+                            "new": 489,
+                            "diff": 426,
+                            "percent": 676.1904761904761
+                        },
+                        {
+                            "tag": "osugaki",
+                            "old": 319,
+                            "new": 2465,
+                            "diff": 2146,
+                            "percent": 672.7272727272727
+                        },
+                        {
+                            "tag": "red_visor_cap",
+                            "old": 150,
+                            "new": 1126,
+                            "diff": 976,
+                            "percent": 650.6666666666666
+                        },
+                        {
+                            "tag": "surgical_scar",
+                            "old": 81,
+                            "new": 602,
+                            "diff": 521,
+                            "percent": 643.2098765432099
+                        },
+                        {
+                            "tag": "floral_embroidery",
+                            "old": 52,
+                            "new": 381,
+                            "diff": 329,
+                            "percent": 632.6923076923076
+                        },
+                        {
+                            "tag": "clitoris_bar",
+                            "old": 61,
+                            "new": 409,
+                            "diff": 348,
+                            "percent": 570.4918032786885
+                        }
+                    ],
+                    "diff": [
+                        {
+                            "tag": "1girl",
+                            "old": 8038698,
+                            "new": 8762492,
+                            "diff": 723794,
+                            "percent": 9.003871024884875
+                        },
+                        {
+                            "tag": "solo",
+                            "old": 6758680,
+                            "new": 7346705,
+                            "diff": 588025,
+                            "percent": 8.700293548444371
+                        },
+                        {
+                            "tag": "long_hair",
+                            "old": 5921712,
+                            "new": 6484153,
+                            "diff": 562441,
+                            "percent": 9.497945864304107
+                        },
+                        {
+                            "tag": "looking_at_viewer",
+                            "old": 4666413,
+                            "new": 5155338,
+                            "diff": 488925,
+                            "percent": 10.477533814516631
+                        },
+                        {
+                            "tag": "breasts",
+                            "old": 4734746,
+                            "new": 5201676,
+                            "diff": 466930,
+                            "percent": 9.861775056148735
+                        },
+                        {
+                            "tag": "smile",
+                            "old": 3973354,
+                            "new": 4354836,
+                            "diff": 381482,
+                            "percent": 9.601007108855642
+                        },
+                        {
+                            "tag": "blush",
+                            "old": 3921729,
+                            "new": 4271698,
+                            "diff": 349969,
+                            "percent": 8.923844559376743
+                        },
+                        {
+                            "tag": "open_mouth",
+                            "old": 3328720,
+                            "new": 3674974,
+                            "diff": 346254,
+                            "percent": 10.402016390684707
+                        },
+                        {
+                            "tag": "simple_background",
+                            "old": 2699020,
+                            "new": 3043888,
+                            "diff": 344868,
+                            "percent": 12.777526657823952
+                        },
+                        {
+                            "tag": "shirt",
+                            "old": 2765060,
+                            "new": 3103462,
+                            "diff": 338402,
+                            "percent": 12.238504770240068
+                        },
+                        {
+                            "tag": "white_background",
+                            "old": 2211596,
+                            "new": 2475786,
+                            "diff": 264190,
+                            "percent": 11.945671813477688
+                        },
+                        {
+                            "tag": "short_hair",
+                            "old": 3000863,
+                            "new": 3254985,
+                            "diff": 254122,
+                            "percent": 8.468297286480588
+                        },
+                        {
+                            "tag": "holding",
+                            "old": 2076835,
+                            "new": 2323810,
+                            "diff": 246975,
+                            "percent": 11.89189319324838
+                        },
+                        {
+                            "tag": "closed_mouth",
+                            "old": 1844307,
+                            "new": 2084832,
+                            "diff": 240525,
+                            "percent": 13.041483874430885
+                        },
+                        {
+                            "tag": "long_sleeves",
+                            "old": 2241661,
+                            "new": 2467118,
+                            "diff": 225457,
+                            "percent": 10.057586762672857
+                        },
+                        {
+                            "tag": "1boy",
+                            "old": 2025149,
+                            "new": 2234780,
+                            "diff": 209631,
+                            "percent": 10.351386490574274
+                        },
+                        {
+                            "tag": "large_breasts",
+                            "old": 2152995,
+                            "new": 2360302,
+                            "diff": 207307,
+                            "percent": 9.628772941878639
+                        },
+                        {
+                            "tag": "blue_eyes",
+                            "old": 2365033,
+                            "new": 2572091,
+                            "diff": 207058,
+                            "percent": 8.754972975007114
+                        },
+                        {
+                            "tag": "black_hair",
+                            "old": 2095178,
+                            "new": 2299476,
+                            "diff": 204298,
+                            "percent": 9.75086603620313
+                        },
+                        {
+                            "tag": "hair_ornament",
+                            "old": 1966330,
+                            "new": 2166480,
+                            "diff": 200150,
+                            "percent": 10.178861127074295
+                        }
+                    ]
+                },
+                "artist": {
+                    "percent": [
+                        {
+                            "tag": "juukyuu",
+                            "old": 69,
+                            "new": 1961,
+                            "diff": 1892,
+                            "percent": 2742.0289855072465
+                        },
+                        {
+                            "tag": "anpolly",
+                            "old": 54,
+                            "new": 592,
+                            "diff": 538,
+                            "percent": 996.2962962962964
+                        },
+                        {
+                            "tag": "nukotun",
+                            "old": 58,
+                            "new": 511,
+                            "diff": 453,
+                            "percent": 781.0344827586207
+                        },
+                        {
+                            "tag": "pnyo_emc",
+                            "old": 71,
+                            "new": 548,
+                            "diff": 477,
+                            "percent": 671.830985915493
+                        },
+                        {
+                            "tag": "interruption_(echo-023)",
+                            "old": 58,
+                            "new": 443,
+                            "diff": 385,
+                            "percent": 663.7931034482759
+                        },
+                        {
+                            "tag": "watawata22",
+                            "old": 90,
+                            "new": 634,
+                            "diff": 544,
+                            "percent": 604.4444444444445
+                        },
+                        {
+                            "tag": "butter_run",
+                            "old": 51,
+                            "new": 340,
+                            "diff": 289,
+                            "percent": 566.6666666666667
+                        },
+                        {
+                            "tag": "konsai_2",
+                            "old": 103,
+                            "new": 572,
+                            "diff": 469,
+                            "percent": 455.33980582524276
+                        },
+                        {
+                            "tag": "t2ukmyjm",
+                            "old": 116,
+                            "new": 628,
+                            "diff": 512,
+                            "percent": 441.37931034482756
+                        },
+                        {
+                            "tag": "otu_(o2h2_oh4)",
+                            "old": 134,
+                            "new": 689,
+                            "diff": 555,
+                            "percent": 414.17910447761193
+                        },
+                        {
+                            "tag": "danna_(dng_satou)",
+                            "old": 50,
+                            "new": 252,
+                            "diff": 202,
+                            "percent": 404.0
+                        },
+                        {
+                            "tag": "seine_(hanamukes)",
+                            "old": 67,
+                            "new": 311,
+                            "diff": 244,
+                            "percent": 364.17910447761193
+                        },
+                        {
+                            "tag": "motimamire",
+                            "old": 51,
+                            "new": 232,
+                            "diff": 181,
+                            "percent": 354.9019607843137
+                        },
+                        {
+                            "tag": "hanataka_retomo",
+                            "old": 59,
+                            "new": 268,
+                            "diff": 209,
+                            "percent": 354.2372881355932
+                        },
+                        {
+                            "tag": "gohan_(horth-waribasi)",
+                            "old": 53,
+                            "new": 237,
+                            "diff": 184,
+                            "percent": 347.1698113207547
+                        },
+                        {
+                            "tag": "ogata_kouji",
+                            "old": 69,
+                            "new": 289,
+                            "diff": 220,
+                            "percent": 318.84057971014494
+                        },
+                        {
+                            "tag": "boutsoftheblind",
+                            "old": 87,
+                            "new": 358,
+                            "diff": 271,
+                            "percent": 311.49425287356325
+                        },
+                        {
+                            "tag": "yoshitsuki",
+                            "old": 84,
+                            "new": 344,
+                            "diff": 260,
+                            "percent": 309.5238095238095
+                        },
+                        {
+                            "tag": "jimini_shijimi",
+                            "old": 98,
+                            "new": 368,
+                            "diff": 270,
+                            "percent": 275.51020408163265
+                        },
+                        {
+                            "tag": "raru_buran",
+                            "old": 110,
+                            "new": 406,
+                            "diff": 296,
+                            "percent": 269.09090909090907
+                        }
+                    ],
+                    "diff": [
+                        {
+                            "tag": "juukyuu",
+                            "old": 69,
+                            "new": 1961,
+                            "diff": 1892,
+                            "percent": 2742.0289855072465
+                        },
+                        {
+                            "tag": "jun_(navigavi)",
+                            "old": 1127,
+                            "new": 2997,
+                            "diff": 1870,
+                            "percent": 165.92724046140194
+                        },
+                        {
+                            "tag": "yohane",
+                            "old": 2608,
+                            "new": 4272,
+                            "diff": 1664,
+                            "percent": 63.80368098159509
+                        },
+                        {
+                            "tag": "stanley_lau",
+                            "old": 688,
+                            "new": 1765,
+                            "diff": 1077,
+                            "percent": 156.5406976744186
+                        },
+                        {
+                            "tag": "saitou_natsuki",
+                            "old": 2130,
+                            "new": 3045,
+                            "diff": 915,
+                            "percent": 42.95774647887324
+                        },
+                        {
+                            "tag": "harris_hero",
+                            "old": 667,
+                            "new": 1539,
+                            "diff": 872,
+                            "percent": 130.73463268365816
+                        },
+                        {
+                            "tag": "shouhou-san_daisuki_teitoku",
+                            "old": 673,
+                            "new": 1499,
+                            "diff": 826,
+                            "percent": 122.73402674591382
+                        },
+                        {
+                            "tag": "dikko",
+                            "old": 1602,
+                            "new": 2301,
+                            "diff": 699,
+                            "percent": 43.63295880149813
+                        },
+                        {
+                            "tag": "otu_(o2h2_oh4)",
+                            "old": 134,
+                            "new": 689,
+                            "diff": 555,
+                            "percent": 414.17910447761193
+                        },
+                        {
+                            "tag": "watawata22",
+                            "old": 90,
+                            "new": 634,
+                            "diff": 544,
+                            "percent": 604.4444444444445
+                        },
+                        {
+                            "tag": "anpolly",
+                            "old": 54,
+                            "new": 592,
+                            "diff": 538,
+                            "percent": 996.2962962962964
+                        },
+                        {
+                            "tag": "t2ukmyjm",
+                            "old": 116,
+                            "new": 628,
+                            "diff": 512,
+                            "percent": 441.37931034482756
+                        },
+                        {
+                            "tag": "kaiman_garupan",
+                            "old": 1249,
+                            "new": 1734,
+                            "diff": 485,
+                            "percent": 38.8310648518815
+                        },
+                        {
+                            "tag": "ishigaki_takashi",
+                            "old": 332,
+                            "new": 815,
+                            "diff": 483,
+                            "percent": 145.4819277108434
+                        },
+                        {
+                            "tag": "youyume-kun",
+                            "old": 2314,
+                            "new": 2792,
+                            "diff": 478,
+                            "percent": 20.65687121866897
+                        },
+                        {
+                            "tag": "pnyo_emc",
+                            "old": 71,
+                            "new": 548,
+                            "diff": 477,
+                            "percent": 671.830985915493
+                        },
+                        {
+                            "tag": "inoino",
+                            "old": 4444,
+                            "new": 4916,
+                            "diff": 472,
+                            "percent": 10.621062106210621
+                        },
+                        {
+                            "tag": "suujiniku",
+                            "old": 908,
+                            "new": 1378,
+                            "diff": 470,
+                            "percent": 51.76211453744494
+                        },
+                        {
+                            "tag": "konsai_2",
+                            "old": 103,
+                            "new": 572,
+                            "diff": 469,
+                            "percent": 455.33980582524276
+                        },
+                        {
+                            "tag": "nukotun",
+                            "old": 58,
+                            "new": 511,
+                            "diff": 453,
+                            "percent": 781.0344827586207
+                        }
+                    ]
+                },
+                "series": {
+                    "percent": [
+                        {
+                            "tag": "comiket_108",
+                            "old": 64,
+                            "new": 1550,
+                            "diff": 1486,
+                            "percent": 2321.875
+                        },
+                        {
+                            "tag": "fire_emblem:_fortune's_weave",
+                            "old": 351,
+                            "new": 5315,
+                            "diff": 4964,
+                            "percent": 1414.2450142450143
+                        },
+                        {
+                            "tag": "astrae_oratio",
+                            "old": 56,
+                            "new": 784,
+                            "diff": 728,
+                            "percent": 1300.0
+                        },
+                        {
+                            "tag": "cytus_ii",
+                            "old": 71,
+                            "new": 792,
+                            "diff": 721,
+                            "percent": 1015.4929577464789
+                        },
+                        {
+                            "tag": "bang_dream!_our_notes",
+                            "old": 304,
+                            "new": 3204,
+                            "diff": 2900,
+                            "percent": 953.9473684210526
+                        },
+                        {
+                            "tag": "grand_theft_auto_vi",
+                            "old": 131,
+                            "new": 1228,
+                            "diff": 1097,
+                            "percent": 837.4045801526718
+                        },
+                        {
+                            "tag": "jack_jeanne",
+                            "old": 79,
+                            "new": 713,
+                            "diff": 634,
+                            "percent": 802.5316455696203
+                        },
+                        {
+                            "tag": "cytus",
+                            "old": 99,
+                            "new": 859,
+                            "diff": 760,
+                            "percent": 767.6767676767677
+                        },
+                        {
+                            "tag": "2026_fifa_world_cup",
+                            "old": 97,
+                            "new": 809,
+                            "diff": 712,
+                            "percent": 734.020618556701
+                        },
+                        {
+                            "tag": "hololive_dreams",
+                            "old": 196,
+                            "new": 1227,
+                            "diff": 1031,
+                            "percent": 526.0204081632653
+                        },
+                        {
+                            "tag": "suisei_tenshi_primaveil_zwei",
+                            "old": 51,
+                            "new": 276,
+                            "diff": 225,
+                            "percent": 441.1764705882353
+                        },
+                        {
+                            "tag": "callsign:_cedar",
+                            "old": 54,
+                            "new": 291,
+                            "diff": 237,
+                            "percent": 438.8888888888889
+                        },
+                        {
+                            "tag": "kimi_ga_shinu_made_koi_wo_shitai",
+                            "old": 109,
+                            "new": 572,
+                            "diff": 463,
+                            "percent": 424.77064220183485
+                        },
+                        {
+                            "tag": "tate_no_yuusha_no_nariagari_rise",
+                            "old": 81,
+                            "new": 408,
+                            "diff": 327,
+                            "percent": 403.7037037037037
+                        },
+                        {
+                            "tag": "mahou_shoujo_ikusei_keikaku_restart",
+                            "old": 271,
+                            "new": 1265,
+                            "diff": 994,
+                            "percent": 366.78966789667896
+                        },
+                        {
+                            "tag": "marvel_tokon:_fighting_souls",
+                            "old": 123,
+                            "new": 548,
+                            "diff": 425,
+                            "percent": 345.5284552845528
+                        },
+                        {
+                            "tag": "project_diva_f",
+                            "old": 421,
+                            "new": 1840,
+                            "diff": 1419,
+                            "percent": 337.0546318289786
+                        },
+                        {
+                            "tag": "project_diva_f_2nd",
+                            "old": 111,
+                            "new": 470,
+                            "diff": 359,
+                            "percent": 323.4234234234234
+                        },
+                        {
+                            "tag": "mahou_shoujo_ikusei_keikaku_aces",
+                            "old": 52,
+                            "new": 211,
+                            "diff": 159,
+                            "percent": 305.7692307692308
+                        },
+                        {
+                            "tag": "mahou_shoujo_lyrical_nanoha_exceeds:_gun_blaze_vengeance",
+                            "old": 98,
+                            "new": 384,
+                            "diff": 286,
+                            "percent": 291.83673469387753
+                        }
+                    ],
+                    "diff": [
+                        {
+                            "tag": "original",
+                            "old": 1516415,
+                            "new": 1640960,
+                            "diff": 124545,
+                            "percent": 8.21312107833278
+                        },
+                        {
+                            "tag": "blue_archive",
+                            "old": 421878,
+                            "new": 485012,
+                            "diff": 63134,
+                            "percent": 14.964989878590492
+                        },
+                        {
+                            "tag": "touhou",
+                            "old": 1063676,
+                            "new": 1125812,
+                            "diff": 62136,
+                            "percent": 5.841628465811017
+                        },
+                        {
+                            "tag": "umamusume",
+                            "old": 213863,
+                            "new": 255954,
+                            "diff": 42091,
+                            "percent": 19.681291293959216
+                        },
+                        {
+                            "tag": "pokemon",
+                            "old": 390093,
+                            "new": 428396,
+                            "diff": 38303,
+                            "percent": 9.818940611597746
+                        },
+                        {
+                            "tag": "zenless_zone_zero",
+                            "old": 94727,
+                            "new": 132766,
+                            "diff": 38039,
+                            "percent": 40.15644958670707
+                        },
+                        {
+                            "tag": "arknights",
+                            "old": 212875,
+                            "new": 245300,
+                            "diff": 32425,
+                            "percent": 15.231943628890193
+                        },
+                        {
+                            "tag": "genshin_impact",
+                            "old": 300435,
+                            "new": 328065,
+                            "diff": 27630,
+                            "percent": 9.196664835987818
+                        },
+                        {
+                            "tag": "hololive",
+                            "old": 315445,
+                            "new": 341391,
+                            "diff": 25946,
+                            "percent": 8.225205661842793
+                        },
+                        {
+                            "tag": "honkai_(series)",
+                            "old": 178953,
+                            "new": 200307,
+                            "diff": 21354,
+                            "percent": 11.932742116645151
+                        },
+                        {
+                            "tag": "fate_(series)",
+                            "old": 397370,
+                            "new": 417349,
+                            "diff": 19979,
+                            "percent": 5.027807836525152
+                        },
+                        {
+                            "tag": "fate/grand_order",
+                            "old": 296807,
+                            "new": 313427,
+                            "diff": 16620,
+                            "percent": 5.599598392221208
+                        },
+                        {
+                            "tag": "indie_virtual_youtuber",
+                            "old": 80177,
+                            "new": 96713,
+                            "diff": 16536,
+                            "percent": 20.624368584506776
+                        },
+                        {
+                            "tag": "vocaloid",
+                            "old": 201127,
+                            "new": 216586,
+                            "diff": 15459,
+                            "percent": 7.686188328767396
+                        },
+                        {
+                            "tag": "idolmaster",
+                            "old": 278795,
+                            "new": 294091,
+                            "diff": 15296,
+                            "percent": 5.486468552161982
+                        },
+                        {
+                            "tag": "honkai:_star_rail",
+                            "old": 126296,
+                            "new": 141504,
+                            "diff": 15208,
+                            "percent": 12.041553176664344
+                        },
+                        {
+                            "tag": "wuthering_waves",
+                            "old": 49603,
+                            "new": 63079,
+                            "diff": 13476,
+                            "percent": 27.167711630344936
+                        },
+                        {
+                            "tag": "fire_emblem",
+                            "old": 121333,
+                            "new": 134406,
+                            "diff": 13073,
+                            "percent": 10.774480149670742
+                        },
+                        {
+                            "tag": "kantai_collection",
+                            "old": 538083,
+                            "new": 550682,
+                            "diff": 12599,
+                            "percent": 2.341460332327912
+                        },
+                        {
+                            "tag": "bang_dream!",
+                            "old": 51814,
+                            "new": 63430,
+                            "diff": 11616,
+                            "percent": 22.418651329756436
+                        }
+                    ]
+                },
+                "character": {
+                    "percent": [
+                        {
+                            "tag": "eldreda_sunbringer",
+                            "old": 53,
+                            "new": 1558,
+                            "diff": 1505,
+                            "percent": 2839.622641509434
+                        },
+                        {
+                            "tag": "kisaki_(swimsuit)_(blue_archive)",
+                            "old": 67,
+                            "new": 1650,
+                            "diff": 1583,
+                            "percent": 2362.686567164179
+                        },
+                        {
+                            "tag": "hsin_(wuthering_waves)",
+                            "old": 83,
+                            "new": 1984,
+                            "diff": 1901,
+                            "percent": 2290.3614457831322
+                        },
+                        {
+                            "tag": "shiomi_hotaru",
+                            "old": 68,
+                            "new": 891,
+                            "diff": 823,
+                            "percent": 1210.2941176470588
+                        },
+                        {
+                            "tag": "arcane_(arknights)",
+                            "old": 61,
+                            "new": 758,
+                            "diff": 697,
+                            "percent": 1142.622950819672
+                        },
+                        {
+                            "tag": "medic_(sekaiju_4)",
+                            "old": 66,
+                            "new": 685,
+                            "diff": 619,
+                            "percent": 937.8787878787879
+                        },
+                        {
+                            "tag": "mad_mew_mew",
+                            "old": 98,
+                            "new": 912,
+                            "diff": 814,
+                            "percent": 830.6122448979592
+                        },
+                        {
+                            "tag": "leda_(fire_emblem)",
+                            "old": 72,
+                            "new": 633,
+                            "diff": 561,
+                            "percent": 779.1666666666667
+                        },
+                        {
+                            "tag": "remielle_dan",
+                            "old": 1185,
+                            "new": 9807,
+                            "diff": 8622,
+                            "percent": 727.5949367088607
+                        },
+                        {
+                            "tag": "miyanaga_nonoka",
+                            "old": 55,
+                            "new": 442,
+                            "diff": 387,
+                            "percent": 703.6363636363636
+                        },
+                        {
+                            "tag": "nihilux_(honkai:_star_rail)",
+                            "old": 150,
+                            "new": 1194,
+                            "diff": 1044,
+                            "percent": 696.0
+                        },
+                        {
+                            "tag": "wise_(oath_of_skies)_(zenless_zone_zero)",
+                            "old": 66,
+                            "new": 521,
+                            "diff": 455,
+                            "percent": 689.3939393939394
+                        },
+                        {
+                            "tag": "sengoku_yuno",
+                            "old": 56,
+                            "new": 416,
+                            "diff": 360,
+                            "percent": 642.8571428571429
+                        },
+                        {
+                            "tag": "terui_arisu",
+                            "old": 70,
+                            "new": 471,
+                            "diff": 401,
+                            "percent": 572.8571428571429
+                        },
+                        {
+                            "tag": "nakamachi_arale",
+                            "old": 70,
+                            "new": 466,
+                            "diff": 396,
+                            "percent": 565.7142857142858
+                        },
+                        {
+                            "tag": "belle_(brilliance_of_stars)_(zenless_zone_zero)",
+                            "old": 121,
+                            "new": 788,
+                            "diff": 667,
+                            "percent": 551.2396694214875
+                        },
+                        {
+                            "tag": "kotobuki_hisako",
+                            "old": 106,
+                            "new": 662,
+                            "diff": 556,
+                            "percent": 524.5283018867925
+                        },
+                        {
+                            "tag": "ninae_(fire_emblem)",
+                            "old": 51,
+                            "new": 303,
+                            "diff": 252,
+                            "percent": 494.11764705882354
+                        },
+                        {
+                            "tag": "totsuki_shiina",
+                            "old": 77,
+                            "new": 411,
+                            "diff": 334,
+                            "percent": 433.7662337662338
+                        },
+                        {
+                            "tag": "yakura_yomogi",
+                            "old": 69,
+                            "new": 358,
+                            "diff": 289,
+                            "percent": 418.84057971014494
+                        }
+                    ],
+                    "diff": [
+                        {
+                            "tag": "hatsune_miku",
+                            "old": 139368,
+                            "new": 150702,
+                            "diff": 11334,
+                            "percent": 8.132426381952817
+                        },
+                        {
+                            "tag": "remielle_dan",
+                            "old": 1185,
+                            "new": 9807,
+                            "diff": 8622,
+                            "percent": 727.5949367088607
+                        },
+                        {
+                            "tag": "hakurei_reimu",
+                            "old": 96538,
+                            "new": 103953,
+                            "diff": 7415,
+                            "percent": 7.6809132155213495
+                        },
+                        {
+                            "tag": "sensei_(blue_archive)",
+                            "old": 36272,
+                            "new": 42623,
+                            "diff": 6351,
+                            "percent": 17.509373621526247
+                        },
+                        {
+                            "tag": "kirisame_marisa",
+                            "old": 84261,
+                            "new": 89847,
+                            "diff": 5586,
+                            "percent": 6.629401502474454
+                        },
+                        {
+                            "tag": "flandre_scarlet",
+                            "old": 60819,
+                            "new": 64895,
+                            "diff": 4076,
+                            "percent": 6.701853039346258
+                        },
+                        {
+                            "tag": "sua_(alien_stage)",
+                            "old": 4257,
+                            "new": 8327,
+                            "diff": 4070,
+                            "percent": 95.60723514211887
+                        },
+                        {
+                            "tag": "mizi_(alien_stage)",
+                            "old": 4045,
+                            "new": 7986,
+                            "diff": 3941,
+                            "percent": 97.42892459826948
+                        },
+                        {
+                            "tag": "scaramouche_(genshin_impact)",
+                            "old": 25223,
+                            "new": 29112,
+                            "diff": 3889,
+                            "percent": 15.418467271934347
+                        },
+                        {
+                            "tag": "remilia_scarlet",
+                            "old": 60415,
+                            "new": 64072,
+                            "diff": 3657,
+                            "percent": 6.053132500206902
+                        },
+                        {
+                            "tag": "kei_(blue_archive)",
+                            "old": 5329,
+                            "new": 8978,
+                            "diff": 3649,
+                            "percent": 68.47438543816851
+                        },
+                        {
+                            "tag": "sakayori_iroha",
+                            "old": 8223,
+                            "new": 11579,
+                            "diff": 3356,
+                            "percent": 40.812355587984925
+                        },
+                        {
+                            "tag": "kasane_teto",
+                            "old": 16507,
+                            "new": 19793,
+                            "diff": 3286,
+                            "percent": 19.9067062458351
+                        },
+                        {
+                            "tag": "doodle_sensei_(blue_archive)",
+                            "old": 20731,
+                            "new": 23996,
+                            "diff": 3265,
+                            "percent": 15.749360860547007
+                        },
+                        {
+                            "tag": "komeiji_koishi",
+                            "old": 43632,
+                            "new": 46883,
+                            "diff": 3251,
+                            "percent": 7.4509534286762005
+                        },
+                        {
+                            "tag": "sandrone_(genshin_impact)",
+                            "old": 4630,
+                            "new": 7688,
+                            "diff": 3058,
+                            "percent": 66.0475161987041
+                        },
+                        {
+                            "tag": "columbina_(genshin_impact)",
+                            "old": 7737,
+                            "new": 10698,
+                            "diff": 2961,
+                            "percent": 38.27064753780535
+                        },
+                        {
+                            "tag": "wise_(zenless_zone_zero)",
+                            "old": 7743,
+                            "new": 10648,
+                            "diff": 2905,
+                            "percent": 37.51775797494511
+                        },
+                        {
+                            "tag": "link",
+                            "old": 19965,
+                            "new": 22819,
+                            "diff": 2854,
+                            "percent": 14.295016278487353
+                        },
+                        {
+                            "tag": "kisaki_(blue_archive)",
+                            "old": 11189,
+                            "new": 14038,
+                            "diff": 2849,
+                            "percent": 25.462507820180534
+                        }
+                    ]
+                },
+                "all": {
+                    "percent": [
+                        {
+                            "tag": "eldreda_sunbringer",
+                            "old": 53,
+                            "new": 1558,
+                            "diff": 1505,
+                            "percent": 2839.622641509434
+                        },
+                        {
+                            "tag": "juukyuu",
+                            "old": 69,
+                            "new": 1961,
+                            "diff": 1892,
+                            "percent": 2742.0289855072465
+                        },
+                        {
+                            "tag": "flower_hairclip",
+                            "old": 127,
+                            "new": 3544,
+                            "diff": 3417,
+                            "percent": 2690.551181102362
+                        },
+                        {
+                            "tag": "kisaki_(swimsuit)_(blue_archive)",
+                            "old": 67,
+                            "new": 1650,
+                            "diff": 1583,
+                            "percent": 2362.686567164179
+                        },
+                        {
+                            "tag": "comiket_108",
+                            "old": 64,
+                            "new": 1550,
+                            "diff": 1486,
+                            "percent": 2321.875
+                        },
+                        {
+                            "tag": "hsin_(wuthering_waves)",
+                            "old": 83,
+                            "new": 1984,
+                            "diff": 1901,
+                            "percent": 2290.3614457831322
+                        },
+                        {
+                            "tag": "zither",
+                            "old": 69,
+                            "new": 1350,
+                            "diff": 1281,
+                            "percent": 1856.5217391304348
+                        },
+                        {
+                            "tag": "two-sided_robe",
+                            "old": 100,
+                            "new": 1776,
+                            "diff": 1676,
+                            "percent": 1676.0000000000002
+                        },
+                        {
+                            "tag": "kinky_hair",
+                            "old": 216,
+                            "new": 3616,
+                            "diff": 3400,
+                            "percent": 1574.0740740740741
+                        },
+                        {
+                            "tag": "fire_emblem:_fortune's_weave",
+                            "old": 351,
+                            "new": 5315,
+                            "diff": 4964,
+                            "percent": 1414.2450142450143
+                        },
+                        {
+                            "tag": "full_cleavage",
+                            "old": 1623,
+                            "new": 23861,
+                            "diff": 22238,
+                            "percent": 1370.1786814540974
+                        },
+                        {
+                            "tag": "astrae_oratio",
+                            "old": 56,
+                            "new": 784,
+                            "diff": 728,
+                            "percent": 1300.0
+                        },
+                        {
+                            "tag": "open_onesie",
+                            "old": 50,
+                            "new": 694,
+                            "diff": 644,
+                            "percent": 1288.0
+                        },
+                        {
+                            "tag": "shiomi_hotaru",
+                            "old": 68,
+                            "new": 891,
+                            "diff": 823,
+                            "percent": 1210.2941176470588
+                        },
+                        {
+                            "tag": "arcane_(arknights)",
+                            "old": 61,
+                            "new": 758,
+                            "diff": 697,
+                            "percent": 1142.622950819672
+                        },
+                        {
+                            "tag": "synthwave",
+                            "old": 64,
+                            "new": 781,
+                            "diff": 717,
+                            "percent": 1120.3125
+                        },
+                        {
+                            "tag": "amekaji_gyaru",
+                            "old": 165,
+                            "new": 1886,
+                            "diff": 1721,
+                            "percent": 1043.030303030303
+                        },
+                        {
+                            "tag": "pink_claws",
+                            "old": 59,
+                            "new": 671,
+                            "diff": 612,
+                            "percent": 1037.2881355932204
+                        },
+                        {
+                            "tag": "cytus_ii",
+                            "old": 71,
+                            "new": 792,
+                            "diff": 721,
+                            "percent": 1015.4929577464789
+                        },
+                        {
+                            "tag": "anpolly",
+                            "old": 54,
+                            "new": 592,
+                            "diff": 538,
+                            "percent": 996.2962962962964
+                        }
+                    ],
+                    "diff": [
+                        {
+                            "tag": "highres",
+                            "old": 7700645,
+                            "new": 8594233,
+                            "diff": 893588,
+                            "percent": 11.60406693205569
+                        },
+                        {
+                            "tag": "1girl",
+                            "old": 8038698,
+                            "new": 8762492,
+                            "diff": 723794,
+                            "percent": 9.003871024884875
+                        },
+                        {
+                            "tag": "solo",
+                            "old": 6758680,
+                            "new": 7346705,
+                            "diff": 588025,
+                            "percent": 8.700293548444371
+                        },
+                        {
+                            "tag": "long_hair",
+                            "old": 5921712,
+                            "new": 6484153,
+                            "diff": 562441,
+                            "percent": 9.497945864304107
+                        },
+                        {
+                            "tag": "commentary_request",
+                            "old": 6078701,
+                            "new": 6596430,
+                            "diff": 517729,
+                            "percent": 8.517099294734187
+                        },
+                        {
+                            "tag": "looking_at_viewer",
+                            "old": 4666413,
+                            "new": 5155338,
+                            "diff": 488925,
+                            "percent": 10.477533814516631
+                        },
+                        {
+                            "tag": "breasts",
+                            "old": 4734746,
+                            "new": 5201676,
+                            "diff": 466930,
+                            "percent": 9.861775056148735
+                        },
+                        {
+                            "tag": "commentary",
+                            "old": 3015764,
+                            "new": 3420313,
+                            "diff": 404549,
+                            "percent": 13.414478055975202
+                        },
+                        {
+                            "tag": "absurdres",
+                            "old": 2794151,
+                            "new": 3197679,
+                            "diff": 403528,
+                            "percent": 14.441882346372834
+                        },
+                        {
+                            "tag": "smile",
+                            "old": 3973354,
+                            "new": 4354836,
+                            "diff": 381482,
+                            "percent": 9.601007108855642
+                        },
+                        {
+                            "tag": "blush",
+                            "old": 3921729,
+                            "new": 4271698,
+                            "diff": 349969,
+                            "percent": 8.923844559376743
+                        },
+                        {
+                            "tag": "open_mouth",
+                            "old": 3328720,
+                            "new": 3674974,
+                            "diff": 346254,
+                            "percent": 10.402016390684707
+                        },
+                        {
+                            "tag": "simple_background",
+                            "old": 2699020,
+                            "new": 3043888,
+                            "diff": 344868,
+                            "percent": 12.777526657823952
+                        },
+                        {
+                            "tag": "shirt",
+                            "old": 2765060,
+                            "new": 3103462,
+                            "diff": 338402,
+                            "percent": 12.238504770240068
+                        },
+                        {
+                            "tag": "white_background",
+                            "old": 2211596,
+                            "new": 2475786,
+                            "diff": 264190,
+                            "percent": 11.945671813477688
+                        },
+                        {
+                            "tag": "short_hair",
+                            "old": 3000863,
+                            "new": 3254985,
+                            "diff": 254122,
+                            "percent": 8.468297286480588
+                        },
+                        {
+                            "tag": "holding",
+                            "old": 2076835,
+                            "new": 2323810,
+                            "diff": 246975,
+                            "percent": 11.89189319324838
+                        },
+                        {
+                            "tag": "closed_mouth",
+                            "old": 1844307,
+                            "new": 2084832,
+                            "diff": 240525,
+                            "percent": 13.041483874430885
+                        },
+                        {
+                            "tag": "long_sleeves",
+                            "old": 2241661,
+                            "new": 2467118,
+                            "diff": 225457,
+                            "percent": 10.057586762672857
+                        },
+                        {
+                            "tag": "1boy",
+                            "old": 2025149,
+                            "new": 2234780,
+                            "diff": 209631,
+                            "percent": 10.351386490574274
+                        }
+                    ]
+                },
+                "touhou": {
+                    "percent": [
+                        {
+                            "tag": "kudamaki_tsukasa",
+                            "old": 3388,
+                            "new": 4261,
+                            "diff": 873,
+                            "percent": 25.767414403778037
+                        },
+                        {
+                            "tag": "tenkyuu_chimata",
+                            "old": 1896,
+                            "new": 2201,
+                            "diff": 305,
+                            "percent": 16.08649789029536
+                        },
+                        {
+                            "tag": "iizunamaru_megumu",
+                            "old": 2536,
+                            "new": 2912,
+                            "diff": 376,
+                            "percent": 14.826498422712934
+                        },
+                        {
+                            "tag": "matara_okina",
+                            "old": 3538,
+                            "new": 4048,
+                            "diff": 510,
+                            "percent": 14.414923685698133
+                        },
+                        {
+                            "tag": "miyadeguchi_mizuchi",
+                            "old": 569,
+                            "new": 649,
+                            "diff": 80,
+                            "percent": 14.059753954305801
+                        },
+                        {
+                            "tag": "yomotsu_hisami",
+                            "old": 1142,
+                            "new": 1297,
+                            "diff": 155,
+                            "percent": 13.572679509632223
+                        },
+                        {
+                            "tag": "himemushi_momoyo",
+                            "old": 1285,
+                            "new": 1452,
+                            "diff": 167,
+                            "percent": 12.996108949416344
+                        },
+                        {
+                            "tag": "nippaku_zanmu",
+                            "old": 861,
+                            "new": 970,
+                            "diff": 109,
+                            "percent": 12.659698025551682
+                        },
+                        {
+                            "tag": "maribel_hearn",
+                            "old": 14083,
+                            "new": 15705,
+                            "diff": 1622,
+                            "percent": 11.517432365263083
+                        },
+                        {
+                            "tag": "usami_renko",
+                            "old": 14467,
+                            "new": 16099,
+                            "diff": 1632,
+                            "percent": 11.28084606345476
+                        },
+                        {
+                            "tag": "tenkajin_chiyari",
+                            "old": 943,
+                            "new": 1048,
+                            "diff": 105,
+                            "percent": 11.134676564156946
+                        },
+                        {
+                            "tag": "toutetsu_yuuma",
+                            "old": 2660,
+                            "new": 2949,
+                            "diff": 289,
+                            "percent": 10.864661654135338
+                        },
+                        {
+                            "tag": "okazaki_yumemi",
+                            "old": 1355,
+                            "new": 1499,
+                            "diff": 144,
+                            "percent": 10.62730627306273
+                        },
+                        {
+                            "tag": "watatsuki_no_toyohime",
+                            "old": 1781,
+                            "new": 1966,
+                            "diff": 185,
+                            "percent": 10.387422796181921
+                        },
+                        {
+                            "tag": "goutokuji_mike",
+                            "old": 1347,
+                            "new": 1485,
+                            "diff": 138,
+                            "percent": 10.244988864142538
+                        },
+                        {
+                            "tag": "niwatari_kutaka",
+                            "old": 2250,
+                            "new": 2478,
+                            "diff": 228,
+                            "percent": 10.133333333333333
+                        },
+                        {
+                            "tag": "komano_aunn",
+                            "old": 2643,
+                            "new": 2906,
+                            "diff": 263,
+                            "percent": 9.950813469542187
+                        },
+                        {
+                            "tag": "ebisu_eika",
+                            "old": 673,
+                            "new": 739,
+                            "diff": 66,
+                            "percent": 9.806835066864785
+                        },
+                        {
+                            "tag": "okunoda_miyoi",
+                            "old": 936,
+                            "new": 1027,
+                            "diff": 91,
+                            "percent": 9.722222222222223
+                        },
+                        {
+                            "tag": "yamashiro_takane",
+                            "old": 790,
+                            "new": 864,
+                            "diff": 74,
+                            "percent": 9.367088607594937
+                        }
+                    ],
+                    "diff": [
+                        {
+                            "tag": "hakurei_reimu",
+                            "old": 96538,
+                            "new": 103953,
+                            "diff": 7415,
+                            "percent": 7.6809132155213495
+                        },
+                        {
+                            "tag": "kirisame_marisa",
+                            "old": 84261,
+                            "new": 89847,
+                            "diff": 5586,
+                            "percent": 6.629401502474454
+                        },
+                        {
+                            "tag": "flandre_scarlet",
+                            "old": 60819,
+                            "new": 64895,
+                            "diff": 4076,
+                            "percent": 6.701853039346258
+                        },
+                        {
+                            "tag": "remilia_scarlet",
+                            "old": 60415,
+                            "new": 64072,
+                            "diff": 3657,
+                            "percent": 6.053132500206902
+                        },
+                        {
+                            "tag": "komeiji_koishi",
+                            "old": 43632,
+                            "new": 46883,
+                            "diff": 3251,
+                            "percent": 7.4509534286762005
+                        },
+                        {
+                            "tag": "izayoi_sakuya",
+                            "old": 52020,
+                            "new": 54414,
+                            "diff": 2394,
+                            "percent": 4.602076124567474
+                        },
+                        {
+                            "tag": "cirno",
+                            "old": 39730,
+                            "new": 41887,
+                            "diff": 2157,
+                            "percent": 5.429146740498364
+                        },
+                        {
+                            "tag": "yakumo_yukari",
+                            "old": 37420,
+                            "new": 39454,
+                            "diff": 2034,
+                            "percent": 5.435595938001069
+                        },
+                        {
+                            "tag": "patchouli_knowledge",
+                            "old": 37896,
+                            "new": 39680,
+                            "diff": 1784,
+                            "percent": 4.707620857082541
+                        },
+                        {
+                            "tag": "konpaku_youmu",
+                            "old": 40022,
+                            "new": 41676,
+                            "diff": 1654,
+                            "percent": 4.1327270001499175
+                        },
+                        {
+                            "tag": "kochiya_sanae",
+                            "old": 40244,
+                            "new": 41880,
+                            "diff": 1636,
+                            "percent": 4.065202266176325
+                        },
+                        {
+                            "tag": "usami_renko",
+                            "old": 14467,
+                            "new": 16099,
+                            "diff": 1632,
+                            "percent": 11.28084606345476
+                        },
+                        {
+                            "tag": "maribel_hearn",
+                            "old": 14083,
+                            "new": 15705,
+                            "diff": 1622,
+                            "percent": 11.517432365263083
+                        },
+                        {
+                            "tag": "komeiji_satori",
+                            "old": 30279,
+                            "new": 31860,
+                            "diff": 1581,
+                            "percent": 5.221440602397701
+                        },
+                        {
+                            "tag": "shameimaru_aya",
+                            "old": 33444,
+                            "new": 35020,
+                            "diff": 1576,
+                            "percent": 4.712354981461548
+                        },
+                        {
+                            "tag": "alice_margatroid",
+                            "old": 39074,
+                            "new": 40625,
+                            "diff": 1551,
+                            "percent": 3.969391411168552
+                        },
+                        {
+                            "tag": "fujiwara_no_mokou",
+                            "old": 30077,
+                            "new": 31614,
+                            "diff": 1537,
+                            "percent": 5.110217109419157
+                        },
+                        {
+                            "tag": "reisen_udongein_inaba",
+                            "old": 30513,
+                            "new": 31885,
+                            "diff": 1372,
+                            "percent": 4.496444138563891
+                        },
+                        {
+                            "tag": "rumia",
+                            "old": 21616,
+                            "new": 22893,
+                            "diff": 1277,
+                            "percent": 5.907660991857884
+                        },
+                        {
+                            "tag": "hong_meiling",
+                            "old": 27589,
+                            "new": 28734,
+                            "diff": 1145,
+                            "percent": 4.150204791764834
+                        }
+                    ]
+                }
+            }
+        },
+        {
             "date": "2026-06-21 to 2026-12-06",
             "id": "danbooru-2026-12-06.csv",
             "stats": {
@@ -564818,6 +566540,1728 @@
         }
     ],
     "weekly": [
+        {
+            "date": "2026-04-06 to 2026-12-07",
+            "id": "weekly-danbooru-2026-12-07.csv",
+            "stats": {
+                "general": {
+                    "percent": [
+                        {
+                            "tag": "studs",
+                            "old": 196,
+                            "new": 12118,
+                            "diff": 11922,
+                            "percent": 6082.65306122449
+                        },
+                        {
+                            "tag": "flower_hairclip",
+                            "old": 72,
+                            "new": 3544,
+                            "diff": 3472,
+                            "percent": 4822.222222222222
+                        },
+                        {
+                            "tag": "flower-trimmed_sleeves",
+                            "old": 55,
+                            "new": 1431,
+                            "diff": 1376,
+                            "percent": 2501.818181818182
+                        },
+                        {
+                            "tag": "full_cleavage",
+                            "old": 1169,
+                            "new": 23861,
+                            "diff": 22692,
+                            "percent": 1941.14627887083
+                        },
+                        {
+                            "tag": "zither",
+                            "old": 67,
+                            "new": 1350,
+                            "diff": 1283,
+                            "percent": 1914.9253731343283
+                        },
+                        {
+                            "tag": "holding_unworn_jacket",
+                            "old": 179,
+                            "new": 3598,
+                            "diff": 3419,
+                            "percent": 1910.0558659217877
+                        },
+                        {
+                            "tag": "kinky_hair",
+                            "old": 193,
+                            "new": 3616,
+                            "diff": 3423,
+                            "percent": 1773.5751295336786
+                        },
+                        {
+                            "tag": "two-sided_robe",
+                            "old": 95,
+                            "new": 1776,
+                            "diff": 1681,
+                            "percent": 1769.4736842105265
+                        },
+                        {
+                            "tag": "colored_eyebrows",
+                            "old": 135,
+                            "new": 2307,
+                            "diff": 2172,
+                            "percent": 1608.888888888889
+                        },
+                        {
+                            "tag": "fully_genderswapped_group",
+                            "old": 160,
+                            "new": 2384,
+                            "diff": 2224,
+                            "percent": 1390.0
+                        },
+                        {
+                            "tag": "holding_another's_horns",
+                            "old": 124,
+                            "new": 1661,
+                            "diff": 1537,
+                            "percent": 1239.516129032258
+                        },
+                        {
+                            "tag": "diamond-shaped_earrings",
+                            "old": 151,
+                            "new": 2015,
+                            "diff": 1864,
+                            "percent": 1234.4370860927154
+                        },
+                        {
+                            "tag": "pink_claws",
+                            "old": 51,
+                            "new": 671,
+                            "diff": 620,
+                            "percent": 1215.6862745098038
+                        },
+                        {
+                            "tag": "synthwave",
+                            "old": 60,
+                            "new": 781,
+                            "diff": 721,
+                            "percent": 1201.6666666666667
+                        },
+                        {
+                            "tag": "amekaji_gyaru",
+                            "old": 157,
+                            "new": 1886,
+                            "diff": 1729,
+                            "percent": 1101.2738853503186
+                        },
+                        {
+                            "tag": "braiding_another's_hair",
+                            "old": 102,
+                            "new": 1187,
+                            "diff": 1085,
+                            "percent": 1063.7254901960785
+                        },
+                        {
+                            "tag": "hand_on_own_tail",
+                            "old": 68,
+                            "new": 743,
+                            "diff": 675,
+                            "percent": 992.6470588235294
+                        },
+                        {
+                            "tag": "side_capelet",
+                            "old": 114,
+                            "new": 1217,
+                            "diff": 1103,
+                            "percent": 967.5438596491227
+                        },
+                        {
+                            "tag": "humanized_skin_color",
+                            "old": 103,
+                            "new": 1077,
+                            "diff": 974,
+                            "percent": 945.6310679611651
+                        },
+                        {
+                            "tag": "voice_actor_name",
+                            "old": 99,
+                            "new": 904,
+                            "diff": 805,
+                            "percent": 813.1313131313132
+                        }
+                    ],
+                    "diff": [
+                        {
+                            "tag": "1girl",
+                            "old": 7663875,
+                            "new": 8762492,
+                            "diff": 1098617,
+                            "percent": 14.335006768769063
+                        },
+                        {
+                            "tag": "solo",
+                            "old": 6404500,
+                            "new": 7346705,
+                            "diff": 942205,
+                            "percent": 14.711609024904366
+                        },
+                        {
+                            "tag": "long_hair",
+                            "old": 5640834,
+                            "new": 6484153,
+                            "diff": 843319,
+                            "percent": 14.950253809986252
+                        },
+                        {
+                            "tag": "looking_at_viewer",
+                            "old": 4425083,
+                            "new": 5155338,
+                            "diff": 730255,
+                            "percent": 16.502628312282503
+                        },
+                        {
+                            "tag": "breasts",
+                            "old": 4500169,
+                            "new": 5201676,
+                            "diff": 701507,
+                            "percent": 15.588459011206023
+                        },
+                        {
+                            "tag": "smile",
+                            "old": 3780004,
+                            "new": 4354836,
+                            "diff": 574832,
+                            "percent": 15.207179674942143
+                        },
+                        {
+                            "tag": "open_mouth",
+                            "old": 3139378,
+                            "new": 3674974,
+                            "diff": 535596,
+                            "percent": 17.06057696779426
+                        },
+                        {
+                            "tag": "blush",
+                            "old": 3741309,
+                            "new": 4271698,
+                            "diff": 530389,
+                            "percent": 14.176562267377541
+                        },
+                        {
+                            "tag": "shirt",
+                            "old": 2595134,
+                            "new": 3103462,
+                            "diff": 508328,
+                            "percent": 19.587736124608597
+                        },
+                        {
+                            "tag": "simple_background",
+                            "old": 2536022,
+                            "new": 3043888,
+                            "diff": 507866,
+                            "percent": 20.02608810175937
+                        },
+                        {
+                            "tag": "white_background",
+                            "old": 2085352,
+                            "new": 2475786,
+                            "diff": 390434,
+                            "percent": 18.722690461850085
+                        },
+                        {
+                            "tag": "short_hair",
+                            "old": 2876216,
+                            "new": 3254985,
+                            "diff": 378769,
+                            "percent": 13.169003996918175
+                        },
+                        {
+                            "tag": "holding",
+                            "old": 1956032,
+                            "new": 2323810,
+                            "diff": 367778,
+                            "percent": 18.802248633969178
+                        },
+                        {
+                            "tag": "closed_mouth",
+                            "old": 1723795,
+                            "new": 2084832,
+                            "diff": 361037,
+                            "percent": 20.94431182362172
+                        },
+                        {
+                            "tag": "long_sleeves",
+                            "old": 2125487,
+                            "new": 2467118,
+                            "diff": 341631,
+                            "percent": 16.073069371866307
+                        },
+                        {
+                            "tag": "1boy",
+                            "old": 1920128,
+                            "new": 2234780,
+                            "diff": 314652,
+                            "percent": 16.38703253116459
+                        },
+                        {
+                            "tag": "blue_eyes",
+                            "old": 2259048,
+                            "new": 2572091,
+                            "diff": 313043,
+                            "percent": 13.857297410236525
+                        },
+                        {
+                            "tag": "large_breasts",
+                            "old": 2048685,
+                            "new": 2360302,
+                            "diff": 311617,
+                            "percent": 15.210586302921142
+                        },
+                        {
+                            "tag": "black_hair",
+                            "old": 1996084,
+                            "new": 2299476,
+                            "diff": 303392,
+                            "percent": 15.199360347560523
+                        },
+                        {
+                            "tag": "dress",
+                            "old": 1751914,
+                            "new": 2049967,
+                            "diff": 298053,
+                            "percent": 17.012992646899335
+                        }
+                    ]
+                },
+                "artist": {
+                    "percent": [
+                        {
+                            "tag": "juukyuu",
+                            "old": 68,
+                            "new": 1961,
+                            "diff": 1893,
+                            "percent": 2783.823529411765
+                        },
+                        {
+                            "tag": "shiromochi_sakura",
+                            "old": 184,
+                            "new": 4076,
+                            "diff": 3892,
+                            "percent": 2115.2173913043475
+                        },
+                        {
+                            "tag": "decrilus",
+                            "old": 75,
+                            "new": 985,
+                            "diff": 910,
+                            "percent": 1213.3333333333333
+                        },
+                        {
+                            "tag": "9ml",
+                            "old": 57,
+                            "new": 727,
+                            "diff": 670,
+                            "percent": 1175.438596491228
+                        },
+                        {
+                            "tag": "anpolly",
+                            "old": 54,
+                            "new": 592,
+                            "diff": 538,
+                            "percent": 996.2962962962964
+                        },
+                        {
+                            "tag": "kamei",
+                            "old": 66,
+                            "new": 705,
+                            "diff": 639,
+                            "percent": 968.1818181818181
+                        },
+                        {
+                            "tag": "another_eden_art_team",
+                            "old": 50,
+                            "new": 426,
+                            "diff": 376,
+                            "percent": 752.0
+                        },
+                        {
+                            "tag": "funamushi_(funa)",
+                            "old": 55,
+                            "new": 462,
+                            "diff": 407,
+                            "percent": 740.0
+                        },
+                        {
+                            "tag": "pnyo_emc",
+                            "old": 71,
+                            "new": 548,
+                            "diff": 477,
+                            "percent": 671.830985915493
+                        },
+                        {
+                            "tag": "happy_elements",
+                            "old": 235,
+                            "new": 1681,
+                            "diff": 1446,
+                            "percent": 615.3191489361702
+                        },
+                        {
+                            "tag": "watawata22",
+                            "old": 90,
+                            "new": 634,
+                            "diff": 544,
+                            "percent": 604.4444444444445
+                        },
+                        {
+                            "tag": "hiyoko_spot",
+                            "old": 101,
+                            "new": 702,
+                            "diff": 601,
+                            "percent": 595.049504950495
+                        },
+                        {
+                            "tag": "glassy0302",
+                            "old": 112,
+                            "new": 756,
+                            "diff": 644,
+                            "percent": 575.0
+                        },
+                        {
+                            "tag": "kongeraatio",
+                            "old": 56,
+                            "new": 365,
+                            "diff": 309,
+                            "percent": 551.7857142857143
+                        },
+                        {
+                            "tag": "9rimson",
+                            "old": 125,
+                            "new": 810,
+                            "diff": 685,
+                            "percent": 548.0
+                        },
+                        {
+                            "tag": "boutsoftheblind",
+                            "old": 57,
+                            "new": 358,
+                            "diff": 301,
+                            "percent": 528.0701754385965
+                        },
+                        {
+                            "tag": "otu_(o2h2_oh4)",
+                            "old": 116,
+                            "new": 689,
+                            "diff": 573,
+                            "percent": 493.96551724137925
+                        },
+                        {
+                            "tag": "konsai_2",
+                            "old": 100,
+                            "new": 572,
+                            "diff": 472,
+                            "percent": 472.0
+                        },
+                        {
+                            "tag": "kumacchi",
+                            "old": 103,
+                            "new": 589,
+                            "diff": 486,
+                            "percent": 471.8446601941747
+                        },
+                        {
+                            "tag": "hakuyagen_(yoronbi)",
+                            "old": 76,
+                            "new": 430,
+                            "diff": 354,
+                            "percent": 465.7894736842105
+                        }
+                    ],
+                    "diff": [
+                        {
+                            "tag": "shiromochi_sakura",
+                            "old": 184,
+                            "new": 4076,
+                            "diff": 3892,
+                            "percent": 2115.2173913043475
+                        },
+                        {
+                            "tag": "saitou_natsuki",
+                            "old": 985,
+                            "new": 3045,
+                            "diff": 2060,
+                            "percent": 209.13705583756345
+                        },
+                        {
+                            "tag": "juukyuu",
+                            "old": 68,
+                            "new": 1961,
+                            "diff": 1893,
+                            "percent": 2783.823529411765
+                        },
+                        {
+                            "tag": "jun_(navigavi)",
+                            "old": 1112,
+                            "new": 2997,
+                            "diff": 1885,
+                            "percent": 169.51438848920864
+                        },
+                        {
+                            "tag": "yohane",
+                            "old": 2608,
+                            "new": 4272,
+                            "diff": 1664,
+                            "percent": 63.80368098159509
+                        },
+                        {
+                            "tag": "happy_elements",
+                            "old": 235,
+                            "new": 1681,
+                            "diff": 1446,
+                            "percent": 615.3191489361702
+                        },
+                        {
+                            "tag": "mitarashi_neko",
+                            "old": 1510,
+                            "new": 2932,
+                            "diff": 1422,
+                            "percent": 94.17218543046357
+                        },
+                        {
+                            "tag": "shouhou-san_daisuki_teitoku",
+                            "old": 328,
+                            "new": 1499,
+                            "diff": 1171,
+                            "percent": 357.0121951219512
+                        },
+                        {
+                            "tag": "stanley_lau",
+                            "old": 683,
+                            "new": 1765,
+                            "diff": 1082,
+                            "percent": 158.41874084919473
+                        },
+                        {
+                            "tag": "huke",
+                            "old": 1814,
+                            "new": 2842,
+                            "diff": 1028,
+                            "percent": 56.67034178610805
+                        },
+                        {
+                            "tag": "maru_(marg0613)",
+                            "old": 1428,
+                            "new": 2454,
+                            "diff": 1026,
+                            "percent": 71.84873949579831
+                        },
+                        {
+                            "tag": "inoino",
+                            "old": 3899,
+                            "new": 4916,
+                            "diff": 1017,
+                            "percent": 26.08361118235445
+                        },
+                        {
+                            "tag": "decrilus",
+                            "old": 75,
+                            "new": 985,
+                            "diff": 910,
+                            "percent": 1213.3333333333333
+                        },
+                        {
+                            "tag": "harris_hero",
+                            "old": 643,
+                            "new": 1539,
+                            "diff": 896,
+                            "percent": 139.34681181959564
+                        },
+                        {
+                            "tag": "itomugi-kun",
+                            "old": 5000,
+                            "new": 5892,
+                            "diff": 892,
+                            "percent": 17.84
+                        },
+                        {
+                            "tag": "dikko",
+                            "old": 1416,
+                            "new": 2301,
+                            "diff": 885,
+                            "percent": 62.5
+                        },
+                        {
+                            "tag": "boris_(noborhys)",
+                            "old": 2695,
+                            "new": 3457,
+                            "diff": 762,
+                            "percent": 28.274582560296846
+                        },
+                        {
+                            "tag": "ouchi_kaeru",
+                            "old": 810,
+                            "new": 1507,
+                            "diff": 697,
+                            "percent": 86.04938271604938
+                        },
+                        {
+                            "tag": "9rimson",
+                            "old": 125,
+                            "new": 810,
+                            "diff": 685,
+                            "percent": 548.0
+                        },
+                        {
+                            "tag": "kaiman_garupan",
+                            "old": 1060,
+                            "new": 1734,
+                            "diff": 674,
+                            "percent": 63.58490566037736
+                        }
+                    ]
+                },
+                "series": {
+                    "percent": [
+                        {
+                            "tag": "neverness_to_everness",
+                            "old": 71,
+                            "new": 3062,
+                            "diff": 2991,
+                            "percent": 4212.676056338028
+                        },
+                        {
+                            "tag": "koi_suru_kokoro_to_mahou_no_kotoba",
+                            "old": 94,
+                            "new": 3978,
+                            "diff": 3884,
+                            "percent": 4131.914893617021
+                        },
+                        {
+                            "tag": "bang_dream!_our_notes",
+                            "old": 82,
+                            "new": 3204,
+                            "diff": 3122,
+                            "percent": 3807.3170731707314
+                        },
+                        {
+                            "tag": "kamiina_botan_yoeru_sugata_wa_yuri_no_hana",
+                            "old": 71,
+                            "new": 2492,
+                            "diff": 2421,
+                            "percent": 3409.8591549295775
+                        },
+                        {
+                            "tag": "fire_emblem:_fortune's_weave",
+                            "old": 203,
+                            "new": 5315,
+                            "diff": 5112,
+                            "percent": 2518.226600985222
+                        },
+                        {
+                            "tag": "pragmata",
+                            "old": 50,
+                            "new": 762,
+                            "diff": 712,
+                            "percent": 1424.0
+                        },
+                        {
+                            "tag": "grand_theft_auto_vi",
+                            "old": 110,
+                            "new": 1228,
+                            "diff": 1118,
+                            "percent": 1016.3636363636364
+                        },
+                        {
+                            "tag": "cytus_ii",
+                            "old": 71,
+                            "new": 792,
+                            "diff": 721,
+                            "percent": 1015.4929577464789
+                        },
+                        {
+                            "tag": "hololive_dreams",
+                            "old": 121,
+                            "new": 1227,
+                            "diff": 1106,
+                            "percent": 914.0495867768594
+                        },
+                        {
+                            "tag": "helios_rising_heroes",
+                            "old": 132,
+                            "new": 1331,
+                            "diff": 1199,
+                            "percent": 908.3333333333334
+                        },
+                        {
+                            "tag": "slay_the_spire_2",
+                            "old": 65,
+                            "new": 639,
+                            "diff": 574,
+                            "percent": 883.0769230769231
+                        },
+                        {
+                            "tag": "jack_jeanne",
+                            "old": 78,
+                            "new": 713,
+                            "diff": 635,
+                            "percent": 814.1025641025641
+                        },
+                        {
+                            "tag": "cytus",
+                            "old": 99,
+                            "new": 859,
+                            "diff": 760,
+                            "percent": 767.6767676767677
+                        },
+                        {
+                            "tag": "reitaisai",
+                            "old": 499,
+                            "new": 4329,
+                            "diff": 3830,
+                            "percent": 767.5350701402806
+                        },
+                        {
+                            "tag": "socks_agency",
+                            "old": 52,
+                            "new": 435,
+                            "diff": 383,
+                            "percent": 736.5384615384615
+                        },
+                        {
+                            "tag": "garbage_time",
+                            "old": 85,
+                            "new": 705,
+                            "diff": 620,
+                            "percent": 729.4117647058823
+                        },
+                        {
+                            "tag": "roco_kingdom:_world",
+                            "old": 71,
+                            "new": 587,
+                            "diff": 516,
+                            "percent": 726.7605633802817
+                        },
+                        {
+                            "tag": "roco_kingdom",
+                            "old": 88,
+                            "new": 638,
+                            "diff": 550,
+                            "percent": 625.0
+                        },
+                        {
+                            "tag": "project_tokyo_dolls",
+                            "old": 247,
+                            "new": 1782,
+                            "diff": 1535,
+                            "percent": 621.4574898785426
+                        },
+                        {
+                            "tag": "mahou_shoujo_lyrical_nanoha_exceeds:_gun_blaze_vengeance",
+                            "old": 54,
+                            "new": 384,
+                            "diff": 330,
+                            "percent": 611.1111111111111
+                        }
+                    ],
+                    "diff": [
+                        {
+                            "tag": "original",
+                            "old": 1454286,
+                            "new": 1640960,
+                            "diff": 186674,
+                            "percent": 12.836127144179343
+                        },
+                        {
+                            "tag": "blue_archive",
+                            "old": 390271,
+                            "new": 485012,
+                            "diff": 94741,
+                            "percent": 24.275695606386332
+                        },
+                        {
+                            "tag": "touhou",
+                            "old": 1032212,
+                            "new": 1125812,
+                            "diff": 93600,
+                            "percent": 9.06790465524524
+                        },
+                        {
+                            "tag": "umamusume",
+                            "old": 194142,
+                            "new": 255954,
+                            "diff": 61812,
+                            "percent": 31.838551163581297
+                        },
+                        {
+                            "tag": "pokemon",
+                            "old": 369790,
+                            "new": 428396,
+                            "diff": 58606,
+                            "percent": 15.848454528245762
+                        },
+                        {
+                            "tag": "zenless_zone_zero",
+                            "old": 80890,
+                            "new": 132766,
+                            "diff": 51876,
+                            "percent": 64.13153665471629
+                        },
+                        {
+                            "tag": "arknights",
+                            "old": 195595,
+                            "new": 245300,
+                            "diff": 49705,
+                            "percent": 25.4122037884404
+                        },
+                        {
+                            "tag": "hololive",
+                            "old": 299281,
+                            "new": 341391,
+                            "diff": 42110,
+                            "percent": 14.070388698246797
+                        },
+                        {
+                            "tag": "genshin_impact",
+                            "old": 288286,
+                            "new": 328065,
+                            "diff": 39779,
+                            "percent": 13.798450150198066
+                        },
+                        {
+                            "tag": "honkai_(series)",
+                            "old": 167413,
+                            "new": 200307,
+                            "diff": 32894,
+                            "percent": 19.648414400315385
+                        },
+                        {
+                            "tag": "fate_(series)",
+                            "old": 387211,
+                            "new": 417349,
+                            "diff": 30138,
+                            "percent": 7.783353262174887
+                        },
+                        {
+                            "tag": "indie_virtual_youtuber",
+                            "old": 71640,
+                            "new": 96713,
+                            "diff": 25073,
+                            "percent": 34.99860413176996
+                        },
+                        {
+                            "tag": "fate/grand_order",
+                            "old": 289149,
+                            "new": 313427,
+                            "diff": 24278,
+                            "percent": 8.396363120743976
+                        },
+                        {
+                            "tag": "honkai:_star_rail",
+                            "old": 117389,
+                            "new": 141504,
+                            "diff": 24115,
+                            "percent": 20.54281065517212
+                        },
+                        {
+                            "tag": "idolmaster",
+                            "old": 270084,
+                            "new": 294091,
+                            "diff": 24007,
+                            "percent": 8.888716103138282
+                        },
+                        {
+                            "tag": "vocaloid",
+                            "old": 192834,
+                            "new": 216586,
+                            "diff": 23752,
+                            "percent": 12.317329931443625
+                        },
+                        {
+                            "tag": "wuthering_waves",
+                            "old": 42109,
+                            "new": 63079,
+                            "diff": 20970,
+                            "percent": 49.799330309435035
+                        },
+                        {
+                            "tag": "kantai_collection",
+                            "old": 529894,
+                            "new": 550682,
+                            "diff": 20788,
+                            "percent": 3.9230487606955355
+                        },
+                        {
+                            "tag": "fire_emblem",
+                            "old": 115679,
+                            "new": 134406,
+                            "diff": 18727,
+                            "percent": 16.188763734126333
+                        },
+                        {
+                            "tag": "hololive_english",
+                            "old": 101695,
+                            "new": 119350,
+                            "diff": 17655,
+                            "percent": 17.36073553272039
+                        }
+                    ]
+                },
+                "character": {
+                    "percent": [
+                        {
+                            "tag": "diana_(pragmata)",
+                            "old": 50,
+                            "new": 736,
+                            "diff": 686,
+                            "percent": 1372.0
+                        },
+                        {
+                            "tag": "leda_(fire_emblem)",
+                            "old": 50,
+                            "new": 633,
+                            "diff": 583,
+                            "percent": 1166.0
+                        },
+                        {
+                            "tag": "nihilux_(honkai:_star_rail)",
+                            "old": 97,
+                            "new": 1194,
+                            "diff": 1097,
+                            "percent": 1130.9278350515465
+                        },
+                        {
+                            "tag": "denia_(wuthering_waves)",
+                            "old": 257,
+                            "new": 2827,
+                            "diff": 2570,
+                            "percent": 1000.0
+                        },
+                        {
+                            "tag": "medic_(sekaiju_4)",
+                            "old": 63,
+                            "new": 685,
+                            "diff": 622,
+                            "percent": 987.3015873015873
+                        },
+                        {
+                            "tag": "lucilla_(wuthering_waves)",
+                            "old": 76,
+                            "new": 817,
+                            "diff": 741,
+                            "percent": 975.0
+                        },
+                        {
+                            "tag": "zhuang_fangyi_(arknights)",
+                            "old": 124,
+                            "new": 1316,
+                            "diff": 1192,
+                            "percent": 961.2903225806452
+                        },
+                        {
+                            "tag": "mad_mew_mew",
+                            "old": 89,
+                            "new": 912,
+                            "diff": 823,
+                            "percent": 924.7191011235955
+                        },
+                        {
+                            "tag": "promeia_(zenless_zone_zero)",
+                            "old": 146,
+                            "new": 1478,
+                            "diff": 1332,
+                            "percent": 912.3287671232877
+                        },
+                        {
+                            "tag": "kuraishi_ringo_(glassy0302)",
+                            "old": 70,
+                            "new": 677,
+                            "diff": 607,
+                            "percent": 867.1428571428571
+                        },
+                        {
+                            "tag": "lohen_(genshin_impact)",
+                            "old": 245,
+                            "new": 2193,
+                            "diff": 1948,
+                            "percent": 795.1020408163265
+                        },
+                        {
+                            "tag": "hiyuki_(wuthering_waves)",
+                            "old": 211,
+                            "new": 1766,
+                            "diff": 1555,
+                            "percent": 736.9668246445498
+                        },
+                        {
+                            "tag": "sengoku_yuno",
+                            "old": 50,
+                            "new": 416,
+                            "diff": 366,
+                            "percent": 732.0
+                        },
+                        {
+                            "tag": "terui_arisu",
+                            "old": 57,
+                            "new": 471,
+                            "diff": 414,
+                            "percent": 726.3157894736843
+                        },
+                        {
+                            "tag": "nakamachi_arale",
+                            "old": 60,
+                            "new": 466,
+                            "diff": 406,
+                            "percent": 676.6666666666666
+                        },
+                        {
+                            "tag": "sole_survivor_(female)",
+                            "old": 52,
+                            "new": 384,
+                            "diff": 332,
+                            "percent": 638.4615384615385
+                        },
+                        {
+                            "tag": "kotobuki_hisako",
+                            "old": 95,
+                            "new": 662,
+                            "diff": 567,
+                            "percent": 596.8421052631579
+                        },
+                        {
+                            "tag": "severian_lowell",
+                            "old": 85,
+                            "new": 581,
+                            "diff": 496,
+                            "percent": 583.5294117647059
+                        },
+                        {
+                            "tag": "leader_(trickcal)",
+                            "old": 59,
+                            "new": 401,
+                            "diff": 342,
+                            "percent": 579.6610169491526
+                        },
+                        {
+                            "tag": "totsuki_shiina",
+                            "old": 63,
+                            "new": 411,
+                            "diff": 348,
+                            "percent": 552.3809523809524
+                        }
+                    ],
+                    "diff": [
+                        {
+                            "tag": "hatsune_miku",
+                            "old": 133222,
+                            "new": 150702,
+                            "diff": 17480,
+                            "percent": 13.120955998258546
+                        },
+                        {
+                            "tag": "hakurei_reimu",
+                            "old": 92932,
+                            "new": 103953,
+                            "diff": 11021,
+                            "percent": 11.859208883915121
+                        },
+                        {
+                            "tag": "sensei_(blue_archive)",
+                            "old": 33488,
+                            "new": 42623,
+                            "diff": 9135,
+                            "percent": 27.278428093645484
+                        },
+                        {
+                            "tag": "kirisame_marisa",
+                            "old": 81663,
+                            "new": 89847,
+                            "diff": 8184,
+                            "percent": 10.02167444252599
+                        },
+                        {
+                            "tag": "sakayori_iroha",
+                            "old": 4323,
+                            "new": 11579,
+                            "diff": 7256,
+                            "percent": 167.84640296090677
+                        },
+                        {
+                            "tag": "flandre_scarlet",
+                            "old": 58915,
+                            "new": 64895,
+                            "diff": 5980,
+                            "percent": 10.150216413477043
+                        },
+                        {
+                            "tag": "scaramouche_(genshin_impact)",
+                            "old": 23345,
+                            "new": 29112,
+                            "diff": 5767,
+                            "percent": 24.703362604412078
+                        },
+                        {
+                            "tag": "kei_(blue_archive)",
+                            "old": 3725,
+                            "new": 8978,
+                            "diff": 5253,
+                            "percent": 141.0201342281879
+                        },
+                        {
+                            "tag": "remilia_scarlet",
+                            "old": 58863,
+                            "new": 64072,
+                            "diff": 5209,
+                            "percent": 8.849362078045631
+                        },
+                        {
+                            "tag": "kaguya_(cho_kaguya-hime!)",
+                            "old": 3256,
+                            "new": 8448,
+                            "diff": 5192,
+                            "percent": 159.45945945945945
+                        },
+                        {
+                            "tag": "komeiji_koishi",
+                            "old": 41725,
+                            "new": 46883,
+                            "diff": 5158,
+                            "percent": 12.361893349310964
+                        },
+                        {
+                            "tag": "saotome_ranma",
+                            "old": 2534,
+                            "new": 7655,
+                            "diff": 5121,
+                            "percent": 202.0915548539858
+                        },
+                        {
+                            "tag": "kasane_teto",
+                            "old": 14819,
+                            "new": 19793,
+                            "diff": 4974,
+                            "percent": 33.5650178824482
+                        },
+                        {
+                            "tag": "runami_yachiyo",
+                            "old": 2831,
+                            "new": 7661,
+                            "diff": 4830,
+                            "percent": 170.61109148710702
+                        },
+                        {
+                            "tag": "doodle_sensei_(blue_archive)",
+                            "old": 19203,
+                            "new": 23996,
+                            "diff": 4793,
+                            "percent": 24.9596417226475
+                        },
+                        {
+                            "tag": "columbina_(genshin_impact)",
+                            "old": 6171,
+                            "new": 10698,
+                            "diff": 4527,
+                            "percent": 73.35926105979583
+                        },
+                        {
+                            "tag": "sua_(alien_stage)",
+                            "old": 3855,
+                            "new": 8327,
+                            "diff": 4472,
+                            "percent": 116.00518806744489
+                        },
+                        {
+                            "tag": "sandrone_(genshin_impact)",
+                            "old": 3253,
+                            "new": 7688,
+                            "diff": 4435,
+                            "percent": 136.33569013218568
+                        },
+                        {
+                            "tag": "mizi_(alien_stage)",
+                            "old": 3678,
+                            "new": 7986,
+                            "diff": 4308,
+                            "percent": 117.12887438825447
+                        },
+                        {
+                            "tag": "wise_(zenless_zone_zero)",
+                            "old": 6599,
+                            "new": 10648,
+                            "diff": 4049,
+                            "percent": 61.35778148204274
+                        }
+                    ]
+                },
+                "all": {
+                    "percent": [
+                        {
+                            "tag": "studs",
+                            "old": 196,
+                            "new": 12118,
+                            "diff": 11922,
+                            "percent": 6082.65306122449
+                        },
+                        {
+                            "tag": "flower_hairclip",
+                            "old": 72,
+                            "new": 3544,
+                            "diff": 3472,
+                            "percent": 4822.222222222222
+                        },
+                        {
+                            "tag": "neverness_to_everness",
+                            "old": 71,
+                            "new": 3062,
+                            "diff": 2991,
+                            "percent": 4212.676056338028
+                        },
+                        {
+                            "tag": "koi_suru_kokoro_to_mahou_no_kotoba",
+                            "old": 94,
+                            "new": 3978,
+                            "diff": 3884,
+                            "percent": 4131.914893617021
+                        },
+                        {
+                            "tag": "bang_dream!_our_notes",
+                            "old": 82,
+                            "new": 3204,
+                            "diff": 3122,
+                            "percent": 3807.3170731707314
+                        },
+                        {
+                            "tag": "kamiina_botan_yoeru_sugata_wa_yuri_no_hana",
+                            "old": 71,
+                            "new": 2492,
+                            "diff": 2421,
+                            "percent": 3409.8591549295775
+                        },
+                        {
+                            "tag": "juukyuu",
+                            "old": 68,
+                            "new": 1961,
+                            "diff": 1893,
+                            "percent": 2783.823529411765
+                        },
+                        {
+                            "tag": "fire_emblem:_fortune's_weave",
+                            "old": 203,
+                            "new": 5315,
+                            "diff": 5112,
+                            "percent": 2518.226600985222
+                        },
+                        {
+                            "tag": "flower-trimmed_sleeves",
+                            "old": 55,
+                            "new": 1431,
+                            "diff": 1376,
+                            "percent": 2501.818181818182
+                        },
+                        {
+                            "tag": "voice_drama_available",
+                            "old": 249,
+                            "new": 6042,
+                            "diff": 5793,
+                            "percent": 2326.5060240963853
+                        },
+                        {
+                            "tag": "shiromochi_sakura",
+                            "old": 184,
+                            "new": 4076,
+                            "diff": 3892,
+                            "percent": 2115.2173913043475
+                        },
+                        {
+                            "tag": "full_cleavage",
+                            "old": 1169,
+                            "new": 23861,
+                            "diff": 22692,
+                            "percent": 1941.14627887083
+                        },
+                        {
+                            "tag": "zither",
+                            "old": 67,
+                            "new": 1350,
+                            "diff": 1283,
+                            "percent": 1914.9253731343283
+                        },
+                        {
+                            "tag": "holding_unworn_jacket",
+                            "old": 179,
+                            "new": 3598,
+                            "diff": 3419,
+                            "percent": 1910.0558659217877
+                        },
+                        {
+                            "tag": "kinky_hair",
+                            "old": 193,
+                            "new": 3616,
+                            "diff": 3423,
+                            "percent": 1773.5751295336786
+                        },
+                        {
+                            "tag": "two-sided_robe",
+                            "old": 95,
+                            "new": 1776,
+                            "diff": 1681,
+                            "percent": 1769.4736842105265
+                        },
+                        {
+                            "tag": "colored_eyebrows",
+                            "old": 135,
+                            "new": 2307,
+                            "diff": 2172,
+                            "percent": 1608.888888888889
+                        },
+                        {
+                            "tag": "pragmata",
+                            "old": 50,
+                            "new": 762,
+                            "diff": 712,
+                            "percent": 1424.0
+                        },
+                        {
+                            "tag": "fully_genderswapped_group",
+                            "old": 160,
+                            "new": 2384,
+                            "diff": 2224,
+                            "percent": 1390.0
+                        },
+                        {
+                            "tag": "diana_(pragmata)",
+                            "old": 50,
+                            "new": 736,
+                            "diff": 686,
+                            "percent": 1372.0
+                        }
+                    ],
+                    "diff": [
+                        {
+                            "tag": "highres",
+                            "old": 7265343,
+                            "new": 8594233,
+                            "diff": 1328890,
+                            "percent": 18.29080884412477
+                        },
+                        {
+                            "tag": "1girl",
+                            "old": 7663875,
+                            "new": 8762492,
+                            "diff": 1098617,
+                            "percent": 14.335006768769063
+                        },
+                        {
+                            "tag": "solo",
+                            "old": 6404500,
+                            "new": 7346705,
+                            "diff": 942205,
+                            "percent": 14.711609024904366
+                        },
+                        {
+                            "tag": "long_hair",
+                            "old": 5640834,
+                            "new": 6484153,
+                            "diff": 843319,
+                            "percent": 14.950253809986252
+                        },
+                        {
+                            "tag": "commentary_request",
+                            "old": 5797037,
+                            "new": 6596430,
+                            "diff": 799393,
+                            "percent": 13.789682556795826
+                        },
+                        {
+                            "tag": "looking_at_viewer",
+                            "old": 4425083,
+                            "new": 5155338,
+                            "diff": 730255,
+                            "percent": 16.502628312282503
+                        },
+                        {
+                            "tag": "breasts",
+                            "old": 4500169,
+                            "new": 5201676,
+                            "diff": 701507,
+                            "percent": 15.588459011206023
+                        },
+                        {
+                            "tag": "commentary",
+                            "old": 2748313,
+                            "new": 3420313,
+                            "diff": 672000,
+                            "percent": 24.45136343640626
+                        },
+                        {
+                            "tag": "absurdres",
+                            "old": 2606550,
+                            "new": 3197679,
+                            "diff": 591129,
+                            "percent": 22.678598146975887
+                        },
+                        {
+                            "tag": "smile",
+                            "old": 3780004,
+                            "new": 4354836,
+                            "diff": 574832,
+                            "percent": 15.207179674942143
+                        },
+                        {
+                            "tag": "open_mouth",
+                            "old": 3139378,
+                            "new": 3674974,
+                            "diff": 535596,
+                            "percent": 17.06057696779426
+                        },
+                        {
+                            "tag": "blush",
+                            "old": 3741309,
+                            "new": 4271698,
+                            "diff": 530389,
+                            "percent": 14.176562267377541
+                        },
+                        {
+                            "tag": "shirt",
+                            "old": 2595134,
+                            "new": 3103462,
+                            "diff": 508328,
+                            "percent": 19.587736124608597
+                        },
+                        {
+                            "tag": "simple_background",
+                            "old": 2536022,
+                            "new": 3043888,
+                            "diff": 507866,
+                            "percent": 20.02608810175937
+                        },
+                        {
+                            "tag": "white_background",
+                            "old": 2085352,
+                            "new": 2475786,
+                            "diff": 390434,
+                            "percent": 18.722690461850085
+                        },
+                        {
+                            "tag": "short_hair",
+                            "old": 2876216,
+                            "new": 3254985,
+                            "diff": 378769,
+                            "percent": 13.169003996918175
+                        },
+                        {
+                            "tag": "holding",
+                            "old": 1956032,
+                            "new": 2323810,
+                            "diff": 367778,
+                            "percent": 18.802248633969178
+                        },
+                        {
+                            "tag": "closed_mouth",
+                            "old": 1723795,
+                            "new": 2084832,
+                            "diff": 361037,
+                            "percent": 20.94431182362172
+                        },
+                        {
+                            "tag": "long_sleeves",
+                            "old": 2125487,
+                            "new": 2467118,
+                            "diff": 341631,
+                            "percent": 16.073069371866307
+                        },
+                        {
+                            "tag": "1boy",
+                            "old": 1920128,
+                            "new": 2234780,
+                            "diff": 314652,
+                            "percent": 16.38703253116459
+                        }
+                    ]
+                },
+                "touhou": {
+                    "percent": [
+                        {
+                            "tag": "kudamaki_tsukasa",
+                            "old": 3160,
+                            "new": 4261,
+                            "diff": 1101,
+                            "percent": 34.84177215189874
+                        },
+                        {
+                            "tag": "maribel_hearn",
+                            "old": 11760,
+                            "new": 15705,
+                            "diff": 3945,
+                            "percent": 33.545918367346935
+                        },
+                        {
+                            "tag": "usami_renko",
+                            "old": 12278,
+                            "new": 16099,
+                            "diff": 3821,
+                            "percent": 31.12070369767063
+                        },
+                        {
+                            "tag": "tenkyuu_chimata",
+                            "old": 1751,
+                            "new": 2201,
+                            "diff": 450,
+                            "percent": 25.69960022844089
+                        },
+                        {
+                            "tag": "miyadeguchi_mizuchi",
+                            "old": 520,
+                            "new": 649,
+                            "diff": 129,
+                            "percent": 24.807692307692307
+                        },
+                        {
+                            "tag": "nippaku_zanmu",
+                            "old": 787,
+                            "new": 970,
+                            "diff": 183,
+                            "percent": 23.252858958068614
+                        },
+                        {
+                            "tag": "yomotsu_hisami",
+                            "old": 1056,
+                            "new": 1297,
+                            "diff": 241,
+                            "percent": 22.821969696969695
+                        },
+                        {
+                            "tag": "matara_okina",
+                            "old": 3345,
+                            "new": 4048,
+                            "diff": 703,
+                            "percent": 21.01644245142003
+                        },
+                        {
+                            "tag": "iizunamaru_megumu",
+                            "old": 2412,
+                            "new": 2912,
+                            "diff": 500,
+                            "percent": 20.729684908789388
+                        },
+                        {
+                            "tag": "himemushi_momoyo",
+                            "old": 1217,
+                            "new": 1452,
+                            "diff": 235,
+                            "percent": 19.309778142974526
+                        },
+                        {
+                            "tag": "watatsuki_no_toyohime",
+                            "old": 1651,
+                            "new": 1966,
+                            "diff": 315,
+                            "percent": 19.079345850999392
+                        },
+                        {
+                            "tag": "toutetsu_yuuma",
+                            "old": 2530,
+                            "new": 2949,
+                            "diff": 419,
+                            "percent": 16.561264822134387
+                        },
+                        {
+                            "tag": "tenkajin_chiyari",
+                            "old": 900,
+                            "new": 1048,
+                            "diff": 148,
+                            "percent": 16.444444444444446
+                        },
+                        {
+                            "tag": "tamatsukuri_misumaru",
+                            "old": 487,
+                            "new": 566,
+                            "diff": 79,
+                            "percent": 16.2217659137577
+                        },
+                        {
+                            "tag": "yamashiro_takane",
+                            "old": 745,
+                            "new": 864,
+                            "diff": 119,
+                            "percent": 15.973154362416109
+                        },
+                        {
+                            "tag": "okazaki_yumemi",
+                            "old": 1300,
+                            "new": 1499,
+                            "diff": 199,
+                            "percent": 15.307692307692308
+                        },
+                        {
+                            "tag": "komano_aunn",
+                            "old": 2522,
+                            "new": 2906,
+                            "diff": 384,
+                            "percent": 15.226011102299761
+                        },
+                        {
+                            "tag": "haniyasushin_keiki",
+                            "old": 2202,
+                            "new": 2537,
+                            "diff": 335,
+                            "percent": 15.213442325158946
+                        },
+                        {
+                            "tag": "ebisu_eika",
+                            "old": 643,
+                            "new": 739,
+                            "diff": 96,
+                            "percent": 14.930015552099535
+                        },
+                        {
+                            "tag": "goutokuji_mike",
+                            "old": 1293,
+                            "new": 1485,
+                            "diff": 192,
+                            "percent": 14.849187935034802
+                        }
+                    ],
+                    "diff": [
+                        {
+                            "tag": "hakurei_reimu",
+                            "old": 92932,
+                            "new": 103953,
+                            "diff": 11021,
+                            "percent": 11.859208883915121
+                        },
+                        {
+                            "tag": "kirisame_marisa",
+                            "old": 81663,
+                            "new": 89847,
+                            "diff": 8184,
+                            "percent": 10.02167444252599
+                        },
+                        {
+                            "tag": "flandre_scarlet",
+                            "old": 58915,
+                            "new": 64895,
+                            "diff": 5980,
+                            "percent": 10.150216413477043
+                        },
+                        {
+                            "tag": "remilia_scarlet",
+                            "old": 58863,
+                            "new": 64072,
+                            "diff": 5209,
+                            "percent": 8.849362078045631
+                        },
+                        {
+                            "tag": "komeiji_koishi",
+                            "old": 41725,
+                            "new": 46883,
+                            "diff": 5158,
+                            "percent": 12.361893349310964
+                        },
+                        {
+                            "tag": "maribel_hearn",
+                            "old": 11760,
+                            "new": 15705,
+                            "diff": 3945,
+                            "percent": 33.545918367346935
+                        },
+                        {
+                            "tag": "usami_renko",
+                            "old": 12278,
+                            "new": 16099,
+                            "diff": 3821,
+                            "percent": 31.12070369767063
+                        },
+                        {
+                            "tag": "izayoi_sakuya",
+                            "old": 50896,
+                            "new": 54414,
+                            "diff": 3518,
+                            "percent": 6.912134548883999
+                        },
+                        {
+                            "tag": "cirno",
+                            "old": 38640,
+                            "new": 41887,
+                            "diff": 3247,
+                            "percent": 8.403209109730849
+                        },
+                        {
+                            "tag": "yakumo_yukari",
+                            "old": 36486,
+                            "new": 39454,
+                            "diff": 2968,
+                            "percent": 8.13462698021159
+                        },
+                        {
+                            "tag": "patchouli_knowledge",
+                            "old": 37075,
+                            "new": 39680,
+                            "diff": 2605,
+                            "percent": 7.026298044504382
+                        },
+                        {
+                            "tag": "konpaku_youmu",
+                            "old": 39135,
+                            "new": 41676,
+                            "diff": 2541,
+                            "percent": 6.4929091605979306
+                        },
+                        {
+                            "tag": "komeiji_satori",
+                            "old": 29378,
+                            "new": 31860,
+                            "diff": 2482,
+                            "percent": 8.448498876710463
+                        },
+                        {
+                            "tag": "kochiya_sanae",
+                            "old": 39438,
+                            "new": 41880,
+                            "diff": 2442,
+                            "percent": 6.191997565799483
+                        },
+                        {
+                            "tag": "alice_margatroid",
+                            "old": 38329,
+                            "new": 40625,
+                            "diff": 2296,
+                            "percent": 5.990242375225026
+                        },
+                        {
+                            "tag": "shameimaru_aya",
+                            "old": 32818,
+                            "new": 35020,
+                            "diff": 2202,
+                            "percent": 6.709732463891767
+                        },
+                        {
+                            "tag": "fujiwara_no_mokou",
+                            "old": 29488,
+                            "new": 31614,
+                            "diff": 2126,
+                            "percent": 7.209712425393381
+                        },
+                        {
+                            "tag": "reisen_udongein_inaba",
+                            "old": 29864,
+                            "new": 31885,
+                            "diff": 2021,
+                            "percent": 6.767345298687383
+                        },
+                        {
+                            "tag": "rumia",
+                            "old": 21183,
+                            "new": 22893,
+                            "diff": 1710,
+                            "percent": 8.072510975782468
+                        },
+                        {
+                            "tag": "saigyouji_yuyuko",
+                            "old": 26864,
+                            "new": 28555,
+                            "diff": 1691,
+                            "percent": 6.294669446098869
+                        }
+                    ]
+                }
+            }
+        },
         {
             "date": "2026-04-06 to 2026-11-30",
             "id": "weekly-danbooru-2026-11-30.csv",
